@@ -2,7 +2,7 @@
 
 # 💫 About Me:
 
-👨‍💻 Web Developer<br>💼 Open To Job Opportunities<br>🌎 [galaxiadev.vercel.app](https://galaxiadev.vercel.app)
+👨‍💻 Web Developer<br>💼 Open To Job Opportunities
 <br>
 
 # 🌐 Socials:
